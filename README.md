@@ -83,4 +83,4 @@ npm run build
 
 ## Authors
 
-[Abhay Sharma](https://github.com/sharma41abhay) and Chaahit Sharma
+ and [Chaahit Sharma](https://github.com/chahitbhardwaj/)
